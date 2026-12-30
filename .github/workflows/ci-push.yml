@@ -1,0 +1,14 @@
+name: CI Push check
+on:
+  push:
+    branches: [main]
+
+jobs:
+  build: ubuntu-latest
+  - step: actions/checkout@v4
+  - run: |
+      echo "Repository: ${{github.repository}}"
+      echo "CommitSHA: ${{github.sha}}"
+      
+
+    
