@@ -6,9 +6,9 @@ on:
 jobs:
   build: 
     runs-on: ubuntu-latest
-    steps: actions/checkout@v4
-     - uses:
-     - run: |
+    steps: 
+    - uses: actions/checkout@v4
+    - run: |
        echo "Repository: ${{github.repository}}"
        echo "CommitSHA: ${{github.sha}}"
 
