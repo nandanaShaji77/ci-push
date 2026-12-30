@@ -4,12 +4,13 @@ on:
     branches: [main]
 
 jobs:
-  build: ubuntu-latest
-  steps: actions/checkout@v4
-  - uses:
-  - run: |
-     echo "Repository: ${{github.repository}}"
-     echo "CommitSHA: ${{github.sha}}"
+  build: 
+    runs-on: ubuntu-latest
+    steps: actions/checkout@v4
+     - uses:
+     - run: |
+       echo "Repository: ${{github.repository}}"
+       echo "CommitSHA: ${{github.sha}}"
 
 
     
