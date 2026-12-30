@@ -5,10 +5,11 @@ on:
 
 jobs:
   build: ubuntu-latest
-  - step: actions/checkout@v4
+  steps: actions/checkout@v4
+  - uses:
   - run: |
-      echo "Repository: ${{github.repository}}"
-      echo "CommitSHA: ${{github.sha}}"
-      
+     echo "Repository: ${{github.repository}}"
+     echo "CommitSHA: ${{github.sha}}"
+
 
     
